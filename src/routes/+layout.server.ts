@@ -1,4 +1,4 @@
-import { ANALYTICS_ID } from '$env/static/private';
+import { ANALYTICS_ID } from '$app/env/private';
 import type { MetaProps } from '$lib';
 
 const title = 'Runes Meta Tags';
