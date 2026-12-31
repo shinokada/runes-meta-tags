@@ -1,6 +1,6 @@
 // routes/about/+page.ts
 
-import type { MetaProps } from '$lib/types.ts';
+import type { MetaProps } from '#lib/types.ts';
 
 const title = 'About - Runes Meta Tags';
 const description = 'About page: Meta tag for Svelte Runes';

@@ -86,9 +86,9 @@
   <div class="controls">
     <h2>Select Test Case:</h2>
     <div class="button-group">
-      <button class:active={selectedTest === 'article'} onclick={() => (selectedTest = 'article')}> Article with Multiple Authors & Tags </button>
-      <button class:active={selectedTest === 'appNoName'} onclick={() => (selectedTest = 'appNoName')}> App Card (IDs Only, No Name) </button>
-      <button class:active={selectedTest === 'appFull'} onclick={() => (selectedTest = 'appFull')}> App Card (Full with Name) </button>
+      <button class={{ active: selectedTest === 'article' }} onclick={() => (selectedTest = 'article')}> Article with Multiple Authors & Tags </button>
+      <button class={{ active: selectedTest === 'appNoName' }} onclick={() => (selectedTest = 'appNoName')}> App Card (IDs Only, No Name) </button>
+      <button class={{ active: selectedTest === 'appFull' }} onclick={() => (selectedTest = 'appFull')}> App Card (Full with Name) </button>
     </div>
   </div>
 
@@ -106,7 +106,7 @@
       <!-- ✅ FIXED: displayTags is now a value, not a function -->
       {#each displayTags as tag, index (index)}
         <!-- ✅ OPTIMIZED: Use pre-computed duplicateKeys Set (O(1) lookup) -->
-        <div class="tag-item" class:duplicate={duplicateKeys.has(tag.key)}>
+        <div class={['tag-item', { duplicate: duplicateKeys.has(tag.key) }]}>
           <span class="index">{index + 1}.</span>
           <code class="meta-tag">
             &lt;meta {tag.attribute}="{tag.key}" content="{tag.content}" /&gt;

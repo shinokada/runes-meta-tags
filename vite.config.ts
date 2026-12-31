@@ -1,3 +1,5 @@
+import adapter from '@sveltejs/adapter-vercel';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import tailwindcss from '@tailwindcss/vite';
 import { svelteTesting } from '@testing-library/svelte/vite';
 import { sveltekit } from '@sveltejs/kit/vite';
@@ -11,7 +13,17 @@ import svelterunehighlightPackage from './node_modules/svelte-rune-highlight/pac
 import runaticsPackage from './node_modules/runatics/package.json' with { type: 'json' };
 
 export default defineConfig({
-  plugins: [sveltekit(), tailwindcss(), devtoolsJson()],
+  plugins: [
+    sveltekit({
+      // Consult https://svelte.dev/docs/kit/integrations
+      // for more information about preprocessors
+      preprocess: vitePreprocess(),
+
+      adapter: adapter()
+    }),
+    tailwindcss(),
+    devtoolsJson()
+  ],
   define: {
     __NAME__: JSON.stringify(pkg.name),
     __DESCRIPTION__: JSON.stringify(pkg.description),
