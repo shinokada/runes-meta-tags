@@ -1,5 +1,5 @@
 import { ANALYTICS_ID } from '$app/env/private';
-import type { MetaProps } from '$lib';
+import type { MetaProps } from '#lib';
 
 const title = 'Runes Meta Tags';
 const description = 'Meta tag for Svelte Runes';

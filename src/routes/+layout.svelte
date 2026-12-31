@@ -1,7 +1,7 @@
 <script lang="ts">
   import '../app.css';
   import { Runatics } from 'runatics';
-  import { MetaTags, type MetaProps, deepMerge } from '$lib';
+  import { MetaTags, type MetaProps, deepMerge } from '#lib';
   import { page } from '$app/state';
   import { Footer } from 'runes-webkit';
   import Nav from './utils/Nav.svelte';
