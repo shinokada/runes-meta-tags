@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.6.0
+
+### Minor Changes
+
+- - Requires Svelte ^5.16.0.
+    Replaced deprecated `class:` directives in MultipleTagsDemo.
+  * **Chores**
+    - Updated project configuration and checks for the SvelteKit 3 migration.
+    - Reduced extra console output during automated tests.
+  * **Documentation**
+    - Added migration guidance, including development cross-origin asset access and steps for reviewing and completing migration work.
+
 ## 0.5.2
 
 ### Patch Changes
