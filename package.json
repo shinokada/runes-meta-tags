@@ -7,7 +7,7 @@
     "email": "connect@codewithshin.com",
     "url": "https://blog.codewithshin.com"
   },
-  "bugs": "https://github.com/shinokada/runes-meta-tag/issues",
+  "bugs": "https://github.com/shinokada/runes-meta-tags/issues",
   "homepage": "https://runes-meta-tag.codewithshin.com/",
   "license": "MIT",
   "keywords": [
@@ -18,7 +18,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shinokada/runes-meta-tag.git"
+    "url": "git+https://github.com/shinokada/runes-meta-tags.git"
   },
   "scripts": {
     "dev": "vite dev",
